@@ -1,6 +1,6 @@
 Welcome to the Probnode wiki!
 
-## References
+## Concepts Model
 
 | Concepts                 | Link                                                                             |
 | ------------------------ | -------------------------------------------------------------------------------- |
