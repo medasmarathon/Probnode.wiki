@@ -14,7 +14,7 @@ In [probability theory](https://en.wikipedia.org/wiki/Probability_theory), the s
    from probnode import SampleSpace
 ```
 
-| Method        | Description           | Link  |
+| Constructor        | Description           | Link  |
 | ------------- |-----------------------| ----- |
 | `SampleSpace(possible_outcomes : List[IOutcome])`     | Init and pass list of outcomes as *Outcome set*. *Outcome set* of *Sample space* cannot be reset after instance initialization | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
 
