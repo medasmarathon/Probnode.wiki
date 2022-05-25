@@ -9,7 +9,7 @@ In [probability theory](https://en.wikipedia.org/wiki/Probability_theory), the s
 ## Reference
 
 '''python
-from probnode import SampleSpace
+      from probnode import SampleSpace
 '''
 
 | Method        | Description           | Link  |
