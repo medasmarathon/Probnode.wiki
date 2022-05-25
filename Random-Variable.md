@@ -15,9 +15,9 @@ More on difference between *Random variable* and *Probability measure* [here](ht
 
 | Constructor        | Description           | Link  |
 | ------------- |-----------------------| ----- |
-| `RandomVariable( probability_distributionn: ProbabilityDistribution, sample_space: SampleSpace)`{:.python}     | Initialize *Random variable* with *Probability distribution* and *Sample Space* its operating on. <br> `probability_distribution`: the distribution [function](https://github.com/medasmarathon/Probnode/wiki/Probability-Function) to give the probabilities for the input *Event* passed to *Random variable* <br> `sample_space`: *Sample space* (with its *Outcome set*) determines which *Event* can pass through to be processed by *Probability function*  | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages)
+| `RandomVariable( probability_distributionn: ProbabilityDistribution, sample_space: SampleSpace)`    | Initialize *Random variable* with *Probability distribution* and *Sample Space* its operating on. <br> `probability_distribution`: the distribution [function](https://github.com/medasmarathon/Probnode/wiki/Probability-Function) to give the probabilities for the input *Event* passed to *Random variable* <br> `sample_space`: *Sample space* (with its *Outcome set*) determines which *Event* can pass through to be processed by *Probability function*  | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages)
 
 
 | Method        | Description           | Link  |
 | ------------- |-----------------------| ----- |
-| `random_variable.__call__(event)`  or `random_variable(event)`   | Returns the probability value of the *Event* passed in, determined by *Probability distribution* | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
+| `random_variable.__call__(event)`  or simply `random_variable(event)`   | Returns the probability value of the *Event* passed in, determined by *Probability distribution* | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
