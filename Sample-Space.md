@@ -8,9 +8,9 @@ In [probability theory](https://en.wikipedia.org/wiki/Probability_theory), the s
 
 ## Reference
 
-'''python
-      from probnode import SampleSpace
-'''
+```python
+   from probnode import SampleSpace
+```
 
 | Method        | Description           | Link  |
 | ------------- |-----------------------| ----- |
