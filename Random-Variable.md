@@ -15,8 +15,8 @@ More on difference between *Random variable* and *Probability measure* [here](ht
 
 | Constructor        | Description           | Link  |
 | ------------- |-----------------------| ----- |
-| `RandomVariable( probability_distributionn: ProbabilityDistribution, sample_space: SampleSpace)`     | Initialize *Random variable* with *Probability distribution* and *Sample Space* its operating on | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) <br> 
-`probability_distribution`: the distribution [function](https://github.com/medasmarathon/Probnode/wiki/Probability-Function) to give the probabilities for the input *Event* passed to *Random variable* <br>
+| `RandomVariable( probability_distributionn: ProbabilityDistribution, sample_space: SampleSpace)`     | Initialize *Random variable* with *Probability distribution* and *Sample Space* its operating on | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages)
+`probability_distribution`: the distribution [function](https://github.com/medasmarathon/Probnode/wiki/Probability-Function) to give the probabilities for the input *Event* passed to *Random variable*
 `sample_space`: *Sample space* (with its *Outcome set*) determines which *Event* can pass through to be processed by *Probability function* |
 
 | Method        | Description           | Link  |
