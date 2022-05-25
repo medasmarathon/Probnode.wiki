@@ -17,7 +17,7 @@ def coin_tossing_probability_distribution(event: BaseEvent) -> float:
     return 0.5
 
 
-random_var = RandomVariable(prob_logic, sample_space)
+random_var = RandomVariable(coin_tossing_probability_distribution, sample_space)
 
 p_X = P__(random_var)
 print(repr(p_X))
