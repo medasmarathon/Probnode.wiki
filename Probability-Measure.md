@@ -10,19 +10,19 @@ or in the context of Probability Space defined [here](https://en.wikipedia.org/w
 ## Reference
 
 ```python
-   from probnode import ProbabilityMeasure
+   from probnode import P__
 ```
 
 Or, alternatively,
 
 ```python
-   from probnode import P__
+   from probnode import ProbabilityMeasureOfEvent
 ```
 
 | Constructor                                          | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                      | Link                                                                 |
 | ---------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| Probability measure: `ProbabilityMeasure(event: BaseEvent = None, random_variable: RandomVariable)` | Initialize _Probability measure_ with defined _Random variable_ on specified _Event_. | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
-| Probability measure factory: `P__(random_variable: RandomVariable)` | Initialize _Probability measure factory_ (for example: `p_X = P__(random_variable_)` with defined _Random variable_. Passing event to the _factory_ will return the _Probability measure_ on the _event_, `p_X(event)`  | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
+| Probability measure: `P__(random_variable: RandomVariable)` | Initialize _Probability measure_ (for example: `p_X = P__(random_variable)` with defined _Random variable_. Passing event to the _Probability measure_ will return the _Probability measure_ on the _event_, `p_X(event)` (equals `ProbabilityMeasureOfEvent(event, random_variable)` | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
+| Probability measure of specified event: `ProbabilityMeasureOfEvent(event: BaseEvent = None, random_variable: RandomVariable)` | Create _Probability measure_ with defined _Random variable_ on specified _Event_. | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
 
 | Method                                                                                 | Description                                      | Link                                                                 |
 | -------------------------------------------------------------------------------------- | ------------------------------------------------ | -------------------------------------------------------------------- |
