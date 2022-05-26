@@ -22,7 +22,7 @@ Or, alternatively,
 | Constructor                                          | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                      | Link                                                                 |
 | ---------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
 | Probability measure: `P__(random_variable: RandomVariable)` | Initialize _Probability measure_ (for example: `p_X = P__(random_variable)` with defined _Random variable_. Passing event to the _Probability measure_ will return the _Probability measure_ on the _event_, `p_X(event)` (equals `ProbabilityMeasureOfEvent(event, random_variable)` | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
-| Probability measure of specified event: `ProbabilityMeasureOfEvent(event: BaseEvent = None, random_variable: RandomVariable)` | Create a determined, or encased _Probability measure_ with defined _Random variable_ on specified _Event_. | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
+| Probability measure of specified event: `ProbabilityMeasureOfEvent(event: BaseEvent, random_variable: RandomVariable)` | Create a determined, or encased _Probability measure_ with defined _Random variable_ on specified _Event_. | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
 
 | Method                                                                                 | Description                                      | Link                                                                 |
 | -------------------------------------------------------------------------------------- | ------------------------------------------------ | -------------------------------------------------------------------- |
@@ -36,5 +36,7 @@ A _Probability measure_ (is a function P:F → [0,1]  ) , alone, does not specif
 A _Probability measure_ belonging to a _Probability space_, a mathematical triplet  (Ω,F,P) , or in other word, belonging to a _Random variable_ X:Ω→R( The technical axiomatic definition requires Ω to be a sample space of a [probability triple](https://en.wikipedia.org/wiki/Probability_space)  (Ω,F,P) (see the [measure-theoretic definition](https://en.wikipedia.org/wiki/Random_variable#Measure-theoretic_definition)) ), can thus be useful as a function to interpret _Event_
 
 ### Characteristics
+
+If the _Random variable_ is not specified, or cannot determine the probability of the event, the probability value will return as `None`
 
 
