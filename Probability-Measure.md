@@ -21,12 +21,12 @@ Or, alternatively,
 
 | Constructor                                          | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                      | Link                                                                 |
 | ---------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| `ProbabilityMeasure( event: BaseEvent = None, random_variable: RandomVariable )` | Initialize _Probability measure_ with defined _Random variable_ on _Event_. | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
-| `P__( random_variable: RandomVariable )` | Initialize _Probability measure_ with defined _Random variable_. | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
+| `ProbabilityMeasure( event: BaseEvent = None, random_variable: RandomVariable )` | Initialize _Probability measure_ with defined _Random variable_ on specified _Event_. | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
+| `P__( random_variable: RandomVariable )` | Initialize _Probability measure factory_ (for example: `p_X = P__(random_variable_)` with defined _Random variable_. Passing event to the _factory_ will return the _Probability measure_ on the _event_, `p_X(event)`  | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
 
 | Method                                                                                 | Description                                      | Link                                                                 |
 | -------------------------------------------------------------------------------------- | ------------------------------------------------ | -------------------------------------------------------------------- |
-| `probability_distribution.__call__(event)` or simply `probability_distribution(event)` | Returns the probability of the _Event_ passed in | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
+| `probability_measure.value` | Returns the calculated probability of the _Event_ passed in | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
 
 ### Some insights
 
@@ -35,6 +35,6 @@ A _Probability measure_ (is a function P:F → [0,1]  ) , alone, does not specif
 
 A _Probability measure_ belonging to a _Probability space_, a mathematical triplet  (Ω,F,P) , or in other word, belonging to a _Random variable_ X:Ω→R( The technical axiomatic definition requires Ω to be a sample space of a [probability triple](https://en.wikipedia.org/wiki/Probability_space)  (Ω,F,P) (see the [measure-theoretic definition](https://en.wikipedia.org/wiki/Random_variable#Measure-theoretic_definition)) ), can thus be useful as a function to interpret _Event_
 
-### Usage
+### Characteristics
 
 
