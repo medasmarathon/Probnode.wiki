@@ -37,5 +37,5 @@ In [probability theory](https://en.wikipedia.org/wiki/Probability_theory), an ev
 
 For any complex _Event_ which is constructed from 3 or more _Events_. Simply chaining the events with set operations
 ```python
-come_complex_event = (event_1 & event_2) // event_3 # P((event_1 and event_2) when event_3)
+come_complex_event = (event_1 & event_2) // event_3 # ((event_1 and event_2) when event_3)
 ```
