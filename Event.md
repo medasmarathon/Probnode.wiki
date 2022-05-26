@@ -15,7 +15,7 @@ In [probability theory](https://en.wikipedia.org/wiki/Probability_theory), an ev
 | Constructor                               | Description                                                                                                   | Link                                                                 |
 | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
 | `Event(outcome: IOutcome) -> AtomicEvent` | Initialize _Event_ with single outcome e.g. [_Atomic event_](https://en.wikipedia.org/wiki/Elementary_event). | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
-| `Event(event: BaseEvent) -> BaseEvent`    | Initialize _Event_ from set operation of other events. `Event(event1 & event2)`                               | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
+|    | Can also initialize _Event_ from set operation of other events. `and_event = event1 & event2`                               | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
 
 | Method                    | Description                                                                                                              | Link                                                                 |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------- |
