@@ -2,7 +2,7 @@
 
 Simulate the _Probability measure_.
 
-The [probability measure](https://en.wikipedia.org/wiki/Probability_measure) {\displaystyle P}P is a [set function](https://en.wikipedia.org/wiki/Set_function) returning an event's [probability](https://en.wikipedia.org/wiki/Probability). A probability is a real number between zero (impossible events have probability zero, though probability-zero events are not necessarily impossible) and one (the event happens [almost surely](https://en.wikipedia.org/wiki/Almost_surely), with almost total certainty). Thus $$ {\displaystyle P}P $$ is a function $$ {\displaystyle P:{\mathcal {F}}\to [0,1].}{\displaystyle P:{\mathcal {F}}\to [0,1].} $$
+The [probability measure](https://en.wikipedia.org/wiki/Probability_measure) {\displaystyle P}P is a [set function](https://en.wikipedia.org/wiki/Set_function) returning an event's [probability](https://en.wikipedia.org/wiki/Probability). A probability is a real number between zero (impossible events have probability zero, though probability-zero events are not necessarily impossible) and one (the event happens [almost surely](https://en.wikipedia.org/wiki/Almost_surely), with almost total certainty). Thus $ {\displaystyle P}P $ is a function ${\displaystyle P:{\mathcal {F}}\to [0,1].}{\displaystyle P:{\mathcal {F}}\to [0,1].} $
 
 [Probability measure definition - Wiki](https://en.wikipedia.org/wiki/Probability_measure)
 or in the context of Probability Space defined [here](https://en.wikipedia.org/wiki/Probability_space#Introduction)
