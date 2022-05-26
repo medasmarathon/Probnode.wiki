@@ -32,3 +32,10 @@ In [probability theory](https://en.wikipedia.org/wiki/Probability_theory), an ev
 | `AndEvent`                 | _Event_ of both 2 _Events_ occuring                                                                                                                                        | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
 | `OrEvent`                  | _Event_ of either 1 in 2 _Events_ occuring                                                                                                                                 | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
 | `ConditionalEvent`         | _Event_ of some _Event_ A occuring given the occurence of _Event_ B                                                                                                        | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
+
+# Notes
+
+For any complex _Event_ which is constructed from 3 or more _Events_. Simply chaining the events with set operations
+```python
+come_complex_event = (event_1 & event_2) // event_3 # P((event_1 and event_2) when event_3)
+```
