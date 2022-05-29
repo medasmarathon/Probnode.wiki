@@ -24,9 +24,6 @@ Or, alternatively,
 | Probability measure: `P__(random_variable: RandomVariable)` | Initialize _Probability measure_ (for example: `p_X = P__(random_variable)` with defined _Random variable_. Passing event to the _Probability measure_ will return the _Probability measure_ on the _event_, `p_X(event)` (equals `ProbabilityMeasureOfEvent(event, random_variable)` | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
 | Probability measure of specified event: `ProbabilityMeasureOfEvent(event: BaseEvent, random_variable: RandomVariable)` | Create a determined, or encased _Probability measure_ with defined _Random variable_ on specified _Event_. | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
 
-| Method                                                                                 | Description                                      | Link                                                                 |
-| -------------------------------------------------------------------------------------- | ------------------------------------------------ | -------------------------------------------------------------------- |
-| `probability_measure_of_event.value` | Returns the calculated probability of the _Event_ passed in | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
 
 ### Some insights
 
@@ -37,6 +34,6 @@ A _Probability measure_ belonging to a _Probability space_, a mathematical tripl
 
 ### Characteristics
 
-If the _Random variable_ is not specified, or cannot determine the probability of the event, the probability value will return as `None`
+If the _Random variable_ is not specified, or cannot determine the probability of the event, the probability value (get by `eval_p(p_x)`) will return as `None`
 
 
