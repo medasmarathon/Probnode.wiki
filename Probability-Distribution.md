@@ -18,7 +18,7 @@ In [probability theory](https://en.wikipedia.org/wiki/Probability_theory) and [s
 
 | Method                                                                                 | Description                                      | Link                                                                 |
 | -------------------------------------------------------------------------------------- | ------------------------------------------------ | -------------------------------------------------------------------- |
-| `probability_distribution.__call__(event)` or simply `probability_distribution(event)` | Returns the probability of the _Event_ passed in | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
+| `probability_distribution(event)` | Returns the probability of the _Event_ passed in | [basic](https://github.com/medasmarathon/Probnode/wiki/Basic-usages) |
 
 ### Usage
 
